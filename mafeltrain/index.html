@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080605">
+<meta name="description" content="MAFELTRAIN'27 Model United Nations: 18, 20 ve 21 Ocak 2027. Allocation sorgula, komiteleri ve study guide'ları gör.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MAFELTRAIN'27 Model United Nations">
+<meta property="og:description" content="18, 20 ve 21 Ocak 2027. Komiteni ve ülkeni öğren.">
+<link rel="icon" href="ico.ico" type="image/x-icon" />
+<title>MAFELTRAIN'27 — Model United Nations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="acilis-aktif">
+
+<div id="acilis" aria-hidden="true">
+ <div class="perde sol"></div>
+ <div class="perde sag"></div>
+ <img id="acLogo" alt="" hidden>
+</div>
+<noscript><style>#acilis{display:none!important}.anim-giris{opacity:1;transform:none}body.acilis-aktif{overflow:auto}</style></noscript>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="el" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+
+<div id="gf-arka" aria-hidden="true">
+ <img class="gf-ozel" id="gfOzel" alt="" hidden>
+ <div class="gf-isik"></div>
+ <div class="gf-parilti" id="gfParilti"></div>
+ <canvas id="gf-toz"></canvas>
+ <canvas id="gf-yaprak"></canvas>
+ <div class="gf-vinyet"></div>
+ <div class="gf-gren"></div>
+</div>
+
+<header class="ustbar">
+ <a class="marka" href="#ana" id="markaTik"><b>MAFELTRAIN’27</b></a>
+ <nav aria-label="Ana menü">
+  <a href="#sorgula">Allocation</a>
+  <a href="#komiteler">Komiteler</a>
+  <a href="#program">Takvim</a>
+ </nav>
+ <div class="ust-aksiyon">
+  <button class="tema-hap" id="noirBtn" type="button" title="Sinema / Noir Modu" aria-label="Sinema modunu aç veya kapat">☾</button>
+  <button class="muzik-hap" id="muzikNavBtn" type="button" aria-label="Müzik çaları aç veya gizle">
+   <span class="muzik-ikon" aria-hidden="true">♫</span>
+   <span class="muzik-yazi">Müzik</span>
+  </button>
+ </div>
+</header>
+
+<main>
+ <section class="hero" id="ana">
+  <div class="hero-icerik">
+   <p class="rozet anim-giris" style="--d:.05s">18, 20, 21 Ocak</p>
+   <h1 class="anim-giris" style="--d:.14s">MAFELTRAIN’27</h1>
+
+   <div class="sayac anim-giris" style="--d:.3s" id="sayac" role="timer" aria-label="Konferansa kalan süre">
+    <div class="pin-sayac"><b>00</b><span>gün</span></div>
+    <div class="pin-sayac"><b>00</b><span>saat</span></div>
+    <div class="pin-sayac"><b>00</b><span>dakika</span></div>
+    <div class="pin-sayac"><b>00</b><span>saniye</span></div>
+   </div>
+
+   <p class="alt" hidden></p>
+  </div>
+
+  <div class="sorgu-alani anim-giris" style="--d:.38s" id="sorgula">
+   <form class="sorgu" id="sorguForm">
+    <svg class="ok" viewBox="0 0 90 60" aria-hidden="true"><path d="M8 8C40 4 74 16 66 48M52 38l14 12 8-18"/></svg>
+    <div class="sorgu-satir">
+     <input id="no" inputmode="numeric" placeholder="Okul numaran" aria-label="Okul numarası" required autocomplete="off">
+     <button class="btn" type="submit">Aç</button>
+    </div>
+   </form>
+   <div id="sonuc" aria-live="polite"></div>
+  </div>
+ </section>
+
+ <section id="komiteler" class="bolum belir">
+  <div class="bolum-baslik"><h2>Komiteler</h2></div>
+
+  <div class="masonry" id="komiteListe"></div>
+ </section>
+
+ <section id="program" class="bolum belir">
+  <div class="bolum-baslik"><h2>Ocak</h2></div>
+
+  <ol class="takvim">
+   <li class="gun" style="--stagger:0"><span>pzt</span><b>18</b><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M70 14C36 2 8 24 10 52s36 42 62 30 26-52 4-66C66 9 50 10 40 16"/></svg></li>
+   <li class="gun ara" style="--stagger:1"><span>sal</span><b>19</b><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M18 22C40 40 60 62 80 80"/><path d="M80 20C58 40 40 64 20 82"/></svg></li>
+   <li class="gun" style="--stagger:2"><span>çar</span><b>20</b><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M70 14C36 2 8 24 10 52s36 42 62 30 26-52 4-66C66 9 50 10 40 16"/></svg></li>
+   <li class="gun" style="--stagger:3"><span>per</span><b>21</b><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M70 14C36 2 8 24 10 52s36 42 62 30 26-52 4-66C66 9 50 10 40 16"/></svg></li>
+  </ol>
+ </section>
+</main>
+
+<div class="sokak" id="sokak">
+ <canvas tabindex="0" aria-label="Sokaktan geçen arabalar. Gizli oyun için Enter."></canvas>
+ <button class="oyun-cik" type="button" aria-label="Oyundan çık" hidden>✕</button>
+ <div class="oyun-son" hidden><b>0</b><small></small><button class="btn" type="button">Tekrar</button></div>
+</div>
+
+<footer>
+ <div class="footer-ic">
+  <span><button class="gizli-gul" id="yilanTetik" type="button" title="Gizli bir teklif..." aria-label="Mayın tarlası">🌹</button></span>
+  <button id="acTekrar" type="button">↺ Perde</button>
+  <button id="adminAc" type="button">Consigliere</button>
+ </div>
+ <p class="imza">made by Utku Bozdag</p>
+</footer>
+
+<aside class="muzik-dock" id="muzikDock" aria-label="Müzik oynatıcı" hidden>
+ <button id="muzikKapat" type="button" aria-label="Müziği kapat">✕</button>
+ <div id="muzikCerceve"></div>
+</aside>
+<audio id="ozelAudio" loop preload="auto"></audio>
+
+<dialog id="guidePencere">
+ <div class="dialog-ust">
+  <span class="etiket">Study Guide</span>
+  <button class="btn ince kucuk kapat" type="button">Kapat</button>
+ </div>
+ <div id="guideIc"></div>
+</dialog>
+
+<dialog id="mayinModal">
+ <div class="dialog-ust">
+  <h3>Mayın Tarlası</h3>
+  <button class="btn ince kucuk kapat" type="button">Kapat</button>
+ </div>
+ <div class="mayin-ust">
+  <span>💣 <b>10</b></span>
+  <button class="mayin-yuz" type="button" aria-label="Yeni oyun">🎩</button>
+  <span>⏱ <b>0</b></span>
+ </div>
+ <div class="mayin-tahta"></div>
+ <button class="mayin-mod btn ince" type="button" aria-pressed="false">⛏️ Kare aç</button>
+ <p class="mayin-mesaj" role="status"></p>
+</dialog>
+
+<dialog id="yilanModal">
+ <div class="dialog-ust">
+  <div>
+   <span class="etiket">Gizli oyun</span>
+   <h3>Corleone Yılanı 🌹</h3>
+  </div>
+  <button class="btn ince kucuk kapat" type="button">Kapat</button>
+ </div>
+ <div class="yilan-alan">
+  <div class="yilan-skorlar">
+   <span>Skor: <b id="yilanSkor">0</b></span>
+   <span>Rekor: <b id="yilanRekor">0</b></span>
+  </div>
+  <canvas id="yilanTuval" width="320" height="320"></canvas>
+  <p class="yilan-mesaj" id="yilanMesaj">Ok tuşları veya WASD ile oyna. Gülleri ve cannolileri topla!</p>
+  <div class="yilan-yon" aria-label="Dokunmatik yön tuşları">
+   <span></span><button class="kontrol-btn" data-yon="0,-1" type="button">▲</button><span></span>
+   <button class="kontrol-btn" data-yon="-1,0" type="button">◀</button><button class="kontrol-btn" data-yon="0,1" type="button">▼</button><button class="kontrol-btn" data-yon="1,0" type="button">▶</button>
+  </div>
+  <button class="btn kucuk" id="yilanBaslat" type="button">Yeniden Başlat</button>
+ </div>
+</dialog>
+
+<dialog id="admin">
+ <div class="dialog-ust">
+  <h3>Consigliere Paneli</h3>
+  <button class="btn ince kucuk kapat" type="button">Kapat</button>
+ </div>
+ <form id="giris" class="form">
+  <input type="password" id="sifre" placeholder="Şifre" aria-label="Şifre" autocomplete="current-password" required>
+  <button class="btn" type="submit">Giriş Yap</button>
+ </form>
+ <div id="panel" hidden>
+  <div class="uyari" id="demoUyari" hidden>Demo modu açık: Girdiğin veriler yalnızca bu tarayıcıda saklanır. Yayına almak için KURULUM.txt adımlarını uygula.</div>
+  <div class="sekme">
+   <button class="btn ince kucuk aktif" data-s="sD" type="button" id="tabD">Delegeler</button>
+   <button class="btn ince kucuk" data-s="sK" type="button" id="tabK">Komiteler</button>
+   <button class="btn ince kucuk" data-s="sT" type="button" id="tabT">Toplu Ekle</button>
+   <button class="btn ince kucuk" data-s="sA" type="button" id="tabA">Logo, Müzik, Arka Plan</button>
+  </div>
+  <div id="sD">
+   <form id="dForm" class="form">
+    <input id="dNo" placeholder="Okul numarası" aria-label="Okul numarası" required>
+    <input id="dIsim" placeholder="Ad soyad (isteğe bağlı)" aria-label="Ad soyad">
+    <select id="dKomite" aria-label="Komite" required></select>
+    <input id="dAlloc" placeholder="Allocation / ülke / rol" aria-label="Alloc, ülke veya rol" required>
+    <button class="btn" type="submit">Delegeyi Kaydet</button>
+   </form>
+   <input id="ara" placeholder="Ara: numara, isim, komite veya alloc…" aria-label="Delege ara">
+   <div class="tablo">
+    <table>
+     <thead><tr><th>No</th><th>İsim</th><th>Komite</th><th>Alloc</th><th></th></tr></thead>
+     <tbody id="dListe"></tbody>
+    </table>
+   </div>
+  </div>
+  <div id="sK" hidden>
+   <form id="kForm" class="form">
+    <p class="duzenle-bilgi" id="kDuzenleBilgi" hidden></p>
+    <input id="kAd" placeholder="Komite adı" aria-label="Komite adı" required>
+    <input id="kKonu" placeholder="Gündem maddesi" aria-label="Gündem maddesi">
+    <textarea id="kGuide" rows="6" placeholder="Study guide metni (isteğe bağlı)" aria-label="Study guide metni"></textarea>
+    <input id="kLink" type="url" placeholder="Study guide linki, örn. Drive (isteğe bağlı)" aria-label="Study guide linki">
+    <label class="dosya-sec">Study guide PDF (en fazla 4 MB)<input id="kPdf" type="file" accept="application/pdf"></label>
+    <label id="kSilSatir" class="kontrol-satir" hidden><input type="checkbox" id="kPdfSil"> Kayıtlı PDF’i kaldır (<span id="kPdfAd"></span>)</label>
+    <div class="dugmeler sol">
+     <button class="btn" type="submit">Komiteyi Kaydet</button>
+     <button class="btn ince kucuk" type="reset">Temizle</button>
+    </div>
+   </form>
+   <div class="tablo"><table><tbody id="kListe"></tbody></table></div>
+  </div>
+  <div id="sT" hidden>
+   <p class="toplu-aciklama">Her satıra bir delege yaz: <b>numara; komite adı; alloc; isim</b>. Excel’den kopyalayıp yapıştırabilirsin. Komiteleri önceden ekle; aynı numara varsa güncellenir.</p>
+   <div class="form">
+    <textarea id="toplu" rows="10" aria-label="Toplu delege listesi" placeholder="1234; UNSC; Fransa; Ayşe Yılmaz"></textarea>
+    <button class="btn" id="topluBtn" type="button">Hepsini Ekle</button>
+   </div>
+  </div>
+  <div id="sA" hidden>
+   <form id="aForm" class="form">
+    <div class="ayar-blok">
+     <h4>Açılış logosu</h4>
+     <p class="ayar-aciklama">Perdenin üstünde görünür. Arka planı şeffaf PNG en iyi durur.</p>
+     <img class="ayar-onizleme logo" id="aLogoOnizleme" alt="Logo önizleme" hidden>
+     <label class="dosya-sec">Logo seç<input id="aLogoDosya" type="file" accept="image/*"></label>
+     <label id="aLogoSilSatir" class="kontrol-satir" hidden><input type="checkbox" id="aLogoSil"> Logoyu kaldır</label>
+    </div>
+
+    <div class="ayar-blok">
+     <h4>Müzik</h4>
+     <p class="ayar-aciklama">En sorunsuzu MP3 yüklemek: sayfaya ilk dokunuşta çalar. YouTube ve Spotify linkleri küçük bir pencerede açılır.</p>
+     <p class="duzenle-bilgi" id="aMuzikBilgi" hidden></p>
+     <input id="aMuzikUrl" placeholder="YouTube, Spotify veya MP3 linki" aria-label="Müzik linki">
+     <label class="dosya-sec">Veya ses dosyası yükle (MP3/WAV/OGG/M4A, en fazla 4 MB)<input id="aMuzikDosya" type="file" accept="audio/*"></label>
+     <label id="aMuzikSilSatir" class="kontrol-satir" hidden><input type="checkbox" id="aMuzikSil"> Varsayılan müziğe dön</label>
+    </div>
+
+    <div class="ayar-blok">
+     <h4>Arka plan</h4>
+     <p class="ayar-aciklama">Kendi seçtiğin resmi arka plan olarak ekle. Görsel yükleyebilir ya da görsel linki yapıştırabilirsin.</p>
+     <img class="ayar-onizleme genis" id="aArkaOnizleme" alt="Arka plan önizleme" hidden>
+     <input id="aArkaUrl" type="url" placeholder="Arka plan görsel linki (https://...)" aria-label="Arka plan linki">
+     <label class="dosya-sec">Veya arka plan görseli seç (JPG/PNG/WEBP, en fazla 4 MB)<input id="aArkaDosya" type="file" accept="image/*"></label>
+     <label id="aArkaSilSatir" class="kontrol-satir" hidden><input type="checkbox" id="aArkaSil"> Arka plan resmini kaldır</label>
+    </div>
+
+    <div class="dugmeler sol">
+     <button class="btn" type="submit">Ayarları Kaydet</button>
+    </div>
+   </form>
+  </div>
+ </div>
+</dialog>
+
+<div id="bildirim" role="status" hidden></div>
+<script>
+/* Güvenlik ağı: sahne.js yüklenmezse açılış ekranı yine de kapanır */
+setTimeout(function () {
+  if (window.SAHNE) return;
+  document.getElementById('acilis').hidden = true;
+  document.body.classList.remove('acilis-aktif');
+  document.body.classList.add('acilis-hazir');
+}, 2500);
+</script>
+<script src="config.js"></script>
+<script src="muzik.js"></script>
+<script src="app.js"></script>
+<script src="egg.js"></script>
+<script src="sahne.js"></script>
+<script src="oyun.js"></script>
+<script src="canli.js"></script>
+<script src="mayin.js"></script>
+</body>
+</html>
